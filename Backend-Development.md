@@ -1,5 +1,5 @@
 
-  Frontend Application Development with Kombucha.js
+  Backend Application Development with Kombucha.js
 ======================================================
 
 
