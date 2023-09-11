@@ -18,6 +18,12 @@ resolve style conflicts.
  The Filename of Every Module
 --------------------------------
 Every module should be named starting with `unit_`.
+Use underscore as word separators.
+
+ex)
+  - unit_main.js
+  - unit_error_dialog.js
+  - unit_user_managers.js
 
 
  The Fields to be Defined in Every Komesmcoir Module
