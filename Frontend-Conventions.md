@@ -3,7 +3,7 @@
 ===============================================================
 
 We defines the form of ES6 modules and its filename as described below. We call
-it Komesmcoir.
+it Komesmcoir convention.
 
  The Purpose of Komesmcoir
 ----------------------------
@@ -73,10 +73,10 @@ Komesmcoir modules must have three fields:
 
 - routes : an array contains [React-Router's routes][routes]
 - path : string contains the abstract path to the main component
-- dialogs : an array of react components
+- dialogs : an array of react components. [They are mostly dialogs][dialogs].
 
 
-
+[dialogs]: https://github.com/kombucha-js/.github/wiki/Frontend-Conventions-for-Dialogs
 [routes]: https://reactrouter.com/en/main/routers/create-browser-router
 
 
