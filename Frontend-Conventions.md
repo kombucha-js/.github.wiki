@@ -18,9 +18,7 @@ resolve style conflicts.
  The Filename of Every Module
 --------------------------------
 Every module should be named starting with `unit_`.
-Use underscore as word separators.
-
-ex)
+Use underscore as word separators. For example:
   - unit_main.js
   - unit_error_dialog.js
   - unit_user_managers.js
