@@ -9,6 +9,6 @@ described below.
 The convention can be devided into three parts :
 
 - [React-Rerenderers.js](https://github.com/kombucha-js/react-rerenderers)
-- [Komesmcoir --- Kombucha.js ES6 Module Convention in React.js](Frontend Conventions)
-- [The Kombucha.js Dialog Convention](Frontend Conventions for Dialogs)
+- [Komesmcoir --- Kombucha.js ES6 Module Convention in React.js](https://github.com/kombucha-js/.github/wiki/Frontend-Conventions)
+- [The Kombucha.js Dialog Convention](https://github.com/kombucha-js/.github/wiki/Frontend-Conventions-for-Dialogs)
 
