@@ -15,11 +15,17 @@ the solutions are tent to vary among the developpers; so we decided to define
 the unique convention for modules which are used in React.js applications to
 resolve style conflicts.
 
- The Fields to be Defined in Komesmcoir Modules
+ The Filename of Every Module
+--------------------------------
+Every module should be named starting with `unit_`.
+
+
+ The Fields to be Defined in Every Komesmcoir Module
 -------------------------------------------------
 
-```javascript
+See the following example:
 
+```javascript
 /*
  * Define components that should be placed outside the router here.
  * These are usually dialogs.
@@ -78,5 +84,3 @@ Komesmcoir modules must have three fields:
 
 [dialogs]: https://github.com/kombucha-js/.github/wiki/Frontend-Conventions-for-Dialogs
 [routes]: https://reactrouter.com/en/main/routers/create-browser-router
-
-
